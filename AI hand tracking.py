@@ -1,11 +1,8 @@
 '''
-Maram Mohammed Zayed
-2213001137
 Simple AI hand recognition
 with
 OK
 HI
-and rock
 '''
 #import the libraries
 #instal:opencv and mediapipe
